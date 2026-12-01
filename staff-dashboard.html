@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Staff Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+      <div class="dashboard">
+
+        <!-- Sidebar -->
+         <aside class="sidebar">
+
+            <h2> Campus Portal </h2>
+            <p> Staff Panel </p>
+
+            <nav> 
+                <a href="#" class="active"> Dashboard</a>
+                <a href="#"> My Profile </a>
+                <a href="#"> My Duties</a>
+                <a href="#"> Work Requests </a>
+                <a href="#"> Assigned Tasks</a>
+                <a href="#"> Task Histroy</a>
+                <a href="#"> Announcements </a>
+                <a href="#"> Logout </a>
+            </nav>
+         </aside>
+
+         <!-- Main Content  -->
+          <main class="main-content">
+
+            <header class="topbar">
+                <h2> Staff Dashboard</h2>
+                <p>Welcome, Ahmed!</p>
+            </header>
+
+            <!-- Staff Information -->
+             <section class="content-box">
+                <h2>My Information</h2>
+                <p><strong>Name:</strong>Ali Ahmed</p>
+                 <p><strong>Staff ID:</strong>STF-001</p>
+                 <p><strong>Department:</strong>Maintainence</p>
+                 <p><strong>Staff Type:</strong>Electrician</p>
+                 <p><strong>Phone:</strong>03008773633</p>
+             </section>
+
+             <!-- Statistics -->
+             <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Assigned Tasks</h3>
+                    <h2>12</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed Tasks</h3>
+                    <h2>8</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Tasks</h3>
+                    <h2>3</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>In Progress</h3>
+                    <h2>1</h2>
+                </div>
+             </section>
+
+             <!-- Assigned Tasks -->
+              <section class="content-box">
+
+                <h2>My Assigned Tasks</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th> Task ID </th>
+                            <th>Task</th>
+                            <th>Location</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>T-001</td>
+                            <td>Repair room lights</td>
+                            <td>Room 101 </td>
+                            <td>High</td>
+                            <td>Pending </td>                        
+                        </tr>
+                        <tr>
+                            <td>T-002</td>
+                            <td>Check electric wiring</td>
+                            <td>Room 110</td>
+                            <td>Medium</td>
+                            <td>In Progress </td>                        
+                        </tr>
+                        <tr>
+                            <td>T-003</td>
+                            <td>Replace damaged switch</td>
+                            <td>Office</td>
+                            <td>Low</td>
+                            <td>Completed</td>                        
+                        </tr>
+                    </tbody>
+                </table>
+              </section>
+
+              <!-- Work Requests -->
+               <section class="content-box">
+
+                <h2> Recent Work Requests </h2>
+                <p> New request: Repair room fan. </p>
+                <p> Location: Room 202.</p>
+                <p> Status: Waiting for assignment.</p>
+               </section>
+          </main>
+      </div>
+</body>
+</html>
