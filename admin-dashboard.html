@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Admin Dashboard</title>
+    
+</head>
+<body>
+      <div class="dashboard">
+
+        <!-- Sidebar -->
+         <aside class="sidebar">
+
+            <h2> CMS Admin </h2>
+
+            <nav> 
+                <a href="admin-dashboard.html"> Dashboard</a>
+                <a href="#"> Manage Students </a>
+                <a href="#"> Verify Students</a>
+                <a href="#"> Manage Staff </a>
+                <a href="#"> Departments </a>
+                <a href="#"> Courses </a>
+                <a href="#"> Announcements </a>
+                <a href="#"> Reports </a>
+                <a href="#"> Settings </a>
+                <a href="login.html"> Logout </a>
+            </nav>
+         </aside>
+
+         <!-- Main Content  -->
+          <main class="main-content">
+
+            <header class="topbar">
+                <h2> Admin Dashboard</h2>
+                <p>Welcome, Administrator!</p>
+            </header>
+
+            <!-- Statistics -->
+             <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Students</h3>
+                    <h2>500</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Staff</h3>
+                    <h2>35</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Departments</h3>
+                    <h2>4</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Requests</h3>
+                    <h2>12</h2>
+                </div>
+             </section>
+
+             <!-- Students Verification -->
+              <section class="content-box">
+
+                <h2>Students Verification Requests</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th> Student ID </th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>BSCS-101</td>
+                            <td>Ali Ahmed</td>
+                            <td>Computer Science </td>
+                            <td>Pending</td>
+                            <td><button> Approve </button>
+                            <button> Reject</button>
+                            </td>                        
+                        </tr>
+                    </tbody>
+                </table>
+              </section>
+
+              <!-- Recent Activity -->
+               <section class="content-box">
+
+                <h2> Recent Activities </h2>
+                <p> New student registration received. </p>
+                <p> New staff member added.</p>
+                <p> New Announcement published.</p>
+               </section>
+          </main>
+      </div>
+</body>
+</html>
