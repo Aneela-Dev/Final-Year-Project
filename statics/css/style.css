@@ -1,0 +1,431 @@
+/* GLOBAL STYLING */
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: 'Seoge UI', Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+h1, h2, h3, h4{
+    color: #172554;
+    font-weight: 700;
+}
+p{
+    color: #64748b;
+}
+
+/* NAVBAR STYLING */
+.navbar{
+    background-color: #172554;
+    padding: 15px 5%;
+    box-shadow: 0 2px 12px rgb(0, 0, 0, 0.15);
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo h2{
+    margin: 0;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.navbar .nav-link{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.nav-link li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 8px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+.nav-link li a:hover, .nav-link li a:focus{
+    background-color: #ffffff;
+    color: #172554;
+    text-decoration: none;
+}
+.nav-buttons{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.nav-buttons a{
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 200;
+}
+.login-btn{
+    background-color: #2563eb;
+    color: white;
+}
+.signup-btn{
+    border: 2px solid #ffffff;
+    color: #ffffff;
+}
+@media (max-width:768px){
+    .navbar{
+        flex-direction: column;
+        gap: 18px;
+    }
+    .navbar .nav-link{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* SECTION HEADINGS */
+section{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+section h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* FEATURES SECTION  */
+.features-section{
+    background-color: #f1f5f9;
+}
+.feature-card{
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgb(0, 0 ,0, 0.05);
+    transition: 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+.feature-card:hover{
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgb(37, 99, 235, 0.12);
+}
+.feature-card h4{
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #1e40af;
+}
+.feature-card p{
+    margin-bottom: 0;
+}
+
+/* CONTACT SECTION  */
+.contact-section{
+    background-color: #ffffff;
+}
+.contact-info, .contact-form{
+    background-color: #f8fafc;
+    padding: 30px;
+    border-radius: 12px;
+    height: 100%;
+    border: 1px solid #e2e8f0;
+}
+.contact-info h4, .contact-form h4{
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+.contact-info p{
+    margin-bottom: 15px;
+}
+.contact-form, .form-control{
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+.contact-form, .form-control:focus{
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgb(37, 99, 235, 0.1);
+}
+.contact-form .btn{
+    padding: 11px 25px;
+    border-radius: 8px;
+}
+
+/* FOOTER SECTION  */
+.footer-section{
+    background-color: #172554;
+    color: #ffffff;
+}
+.footer-section h4{ 
+    color: #ffffff;
+    font-size: 21px;
+}
+.footer-section p{
+    color: #cbd5e1;
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE STYLING */
+@media(max-width:768px){
+    section{
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+    section h2{
+        font-size: 26px;
+    }
+    .feature-card{
+        padding: 25px 20px;
+    }
+    .contact-info, .contact-form{
+        padding: 22px;
+    }
+}
+
+/* HERO SECTION  */
+.hero-section{
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    padding: 80px 0;
+}
+.hero-section h1{
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #172554;
+    margin-bottom: 20px;
+}
+.hero-section p{
+    font-size: 17px;
+    color: #475569;
+    margin-bottom: 25px;
+    max-width: 550px;
+}
+
+
+/* HERO RESPONSIVE DESIGN  */
+@media (max-width: 768px) {
+    .hero-section{
+        min-height: auto;
+        text-align: center;
+        padding: 65px 0;
+    }
+    .hero-section h1{
+        font-size: 34px;
+    }
+    .hero-section p{
+        font-size: 15px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+/* HERO LOGIN & SIGNUP BUTTONS  */
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.primary-btn, .secondary-btn{
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.primary-btn{
+    background-color: #2563eb;
+    color: white;
+    border: 2px solid #2563eb;
+}
+.secondary-btn{
+    background-color: transparent;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+.primary-btn:hover, .secondary-btn:hover{
+    background-color: #1e40af;
+    color: white;
+    border-color: #1e40af;
+}
+
+/* ABOUT SECTION  */
+.about-section{
+    background-color: #ffffff;
+    padding: 80px 0;
+}
+.about-section h2{
+    font-size: 34px;
+    font-weight: 700;
+    color: #172554;
+    margin-bottom: 20px;
+}
+.about-section p{
+    font-size: 16px;
+    line-height: 1.8;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+.about-section .btn{
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.about-section .btn:hover{
+    background-color: #1e40af;
+    transform: translateY(-3px);
+}
+
+/* ABOUT RESPONSIVE DESIGN  */
+@media(max-width: 768px){
+    .about-section{
+        padding: 50px 0;
+        text-align: center;
+    }
+    .about-section h2{
+        font-size: 27px;
+    }
+}
+
+/* NAVBAR IMPROVEMENTS */
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar .nav-link{
+    position: relative;
+    padding: 8px 12px;
+    transition: color 0.3s ease;
+}
+.navbar .nav-link::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #2563eb;
+    bottom: 0;
+    left: 12px;
+    transition: width 0.3s ease;
+}
+.navbar .nav-link:hover::after{
+    width: calc(100% - 24px);
+}
+.navbar .navbar-toggler{
+    border-color: #cbd5e1;
+}
+.navbar .navbar-toggler:focus{
+    box-shadow: 0 0 0 3px rgb(37, 99, 235, 0.15);
+}
+
+
+
+/* MOBILE RESPONSIVE DESIGN  */
+@media screen and (max-width:768px){
+
+    /* navbar  */
+    .navbar{
+        padding: 10px 15px;
+    }
+    .navbar-brand{
+        font-size: 19px;
+    }
+    .navbar .nav-link{
+        padding: 10px;
+    }
+     /* Hero section  */
+     .hero-section{
+        min-height: auto;
+        padding: 60px 15px;
+        text-align: center;
+     }
+     .hero-section h1{
+        font-size: 15px;
+     }
+     .hero-buttons{
+        justify-content: center;
+        gap: 12px;
+     }
+     .hero-buttons a{
+        padding: 10px 20px;
+        font-size: 14px;
+     }
+     /* About section */
+     .about-section{
+        padding: 50px 15px;
+        text-align: center;
+     }
+     .about-section h2{
+        font-size: 27px;
+     }
+     /* Features section  */
+     .features-section{
+        padding: 50px 15px;
+     }
+     .feature-card{
+        margin-bottom: 5px;
+     }
+     /* Contact section  */
+     .contact-section{
+        padding: 50px 15px;
+     }
+     .contact-info, .contact-form{
+        padding: 20px;
+     }
+     /* Footer  */
+     .footer-section{
+        text-align: center;
+        padding: 30px 15px;
+     }
+     .footer-section h4{
+        font-size: 19px;
+        margin-bottom: 10px;
+     }
+}
+/* SMALL MOBILE SCREENS */
+@media  screen and (max-width:480px) {
+    .hero-section h1{
+        font-size: 27px;
+    }
+    .hero-buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-buttons a{
+        width: 80%;
+        text-align: center;
+    }
+    section h2{
+        font-size: 24px;
+    }
+    .feature-card h4{
+        font-size: 18px;
+    }
+}
+
+/* LOGIN BUTTON STYLE  */
+.login-box .login-submit{
+    background-color: blue !important;
+    color: white !important;
+    padding: 15px;
+    width: 100% !important;
+    border-radius: 10px !important;
+    border: none !important;
+    font-size: 18px !important;
+    cursor: pointer;
+}

@@ -1,0 +1,317 @@
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #263238;
+}
+
+h2 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+h4, h5 {
+    font-weight: 600;
+}
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #142d4e;
+    padding: 0 12px 25px;
+}
+
+.sidebar h4 {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.sidebar .nav-link {
+    color: #ffffff;
+    padding: 12px 15px;
+    margin-bottom: 7px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+}
+
+.sidebar .nav-link i {
+    font-size: 17px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #24496f;
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+.sidebar .nav-link.active {
+    background-color: #ffffff;
+    color: #142d4e;
+    font-weight: 700;
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+main {
+    min-height: 100vh;
+    background-color: #f4f6fa;
+}
+
+main > .mb-4 p,
+main > div > p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* =================================
+   CARDS
+================================= */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.card.shadow-sm {
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05) !important;
+}
+
+.card h6 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card h3 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #172b4d;
+    margin-top: 10px;
+}
+
+.card-header {
+    border-bottom: 1px solid #edf0f5;
+    padding: 16px 20px;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+/* =================================
+   TABLES
+================================= */
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+    font-size: 13px;
+}
+
+.table thead th {
+    background-color: #f1f5f9;
+    color: #334155;
+    font-weight: 700;
+    padding: 14px 12px;
+    border-bottom: none;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 14px 12px;
+    color: #475569;
+}
+
+.table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.table .btn {
+    font-size: 12px;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn {
+    border-radius: 7px;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 9px 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #1e5a96;
+    border-color: #1e5a96;
+}
+
+.btn-primary:hover {
+    background-color: #142d4e;
+    border-color: #142d4e;
+    transform: translateY(-2px);
+}
+
+.btn-success:hover,
+.btn-danger:hover,
+.btn-secondary:hover {
+    transform: translateY(-2px);
+}
+
+/* =================================
+   FORMS AND INPUTS
+================================= */
+
+.form-label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #dce2ea;
+    border-radius: 7px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #334155;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #1e5a96;
+    box-shadow: 0 0 0 3px rgba(30,90,150,0.12);
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+/* =================================
+   BADGES
+================================= */
+
+.badge {
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* =================================
+   PROFILE
+================================= */
+
+.card.text-center p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* =================================
+   ANNOUNCEMENTS
+================================= */
+
+.border.rounded {
+    border-color: #e2e8f0 !important;
+    border-radius: 9px !important;
+}
+
+.border.rounded h5 {
+    color: #172b4d;
+    font-size: 16px;
+}
+
+.border.rounded p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* =================================
+   MODAL
+================================= */
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #edf0f5;
+}
+
+.modal-title {
+    color: #172b4d;
+    font-weight: 700;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 991px) {
+
+    .sidebar {
+        min-height: auto;
+        padding-bottom: 15px;
+    }
+
+    .sidebar h4 {
+        padding: 15px 0 !important;
+    }
+
+    .sidebar .nav-link {
+        display: inline-flex;
+        margin: 4px;
+        padding: 9px 12px;
+    }
+
+    main {
+        padding: 20px !important;
+    }
+}
+
+@media (max-width: 576px) {
+
+    main {
+        padding: 15px !important;
+    }
+
+    main h2 {
+        font-size: 22px;
+    }
+
+    .card h3 {
+        font-size: 23px;
+    }
+
+    .table {
+        font-size: 12px;
+    }
+
+    .sidebar .nav-link {
+        font-size: 12px;
+    }
+}

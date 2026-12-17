@@ -1,0 +1,234 @@
+/* =================================
+   HOSTEL MANAGEMENT SYSTEM
+   STAFF DASHBOARD STYLES
+================================= */
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #333;
+}
+
+/* Sidebar */
+aside {
+    background-color: #14213d !important;
+    min-height: 100vh;
+}
+
+aside h4 {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 700;
+    padding: 10px 5px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+aside .nav {
+    margin-top: 20px;
+}
+
+aside .nav-link {
+    color: #dce3f0 !important;
+    padding: 12px 15px;
+    margin-bottom: 7px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+aside .nav-link:hover {
+    background-color: #263b63;
+    color: #ffffff !important;
+    padding-left: 20px;
+}
+
+aside .nav-link.active {
+    background-color: #315b9a;
+    color: #ffffff !important;
+}
+
+aside .nav-link.text-danger {
+    color: #ff8b8b !important;
+}
+
+/* Main Content */
+main {
+    background-color: #f4f6fa;
+    min-height: 100vh;
+}
+
+main h2 {
+    color: #14213d;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+main h5 {
+    color: #14213d;
+    font-weight: 600;
+}
+
+.text-muted {
+    color: #7b8494 !important;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e9edf3;
+    padding: 16px 20px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Summary Numbers */
+.card h3 {
+    font-weight: 700;
+    color: #14213d;
+}
+
+/* Tables */
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #f0f3f8;
+    color: #14213d;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.table tbody td {
+    font-size: 13px;
+    padding: 14px;
+    color: #4b5563;
+}
+
+.table tbody tr:hover {
+    background-color: #f8faff;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 15px;
+}
+
+.btn-primary {
+    background-color: #244b82;
+    border-color: #244b82;
+}
+
+.btn-primary:hover {
+    background-color: #14213d;
+    border-color: #14213d;
+}
+
+.btn-secondary {
+    background-color: #68758a;
+    border-color: #68758a;
+}
+
+/* Badges */
+.badge {
+    padding: 7px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+/* Forms */
+.form-label {
+    color: #374151;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #dce1e9;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #315b9a;
+    box-shadow: 0 0 0 3px rgba(49, 91, 154, 0.12);
+}
+
+/* Textarea */
+textarea.form-control {
+    resize: vertical;
+}
+
+/* Profile */
+.rounded-circle {
+    background-color: #244b82 !important;
+}
+
+/* Announcements */
+.card-body h5 {
+    margin-bottom: 10px;
+}
+
+/* Notification Switches */
+.form-check-input:checked {
+    background-color: #244b82;
+    border-color: #244b82;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+
+    aside {
+        min-height: auto;
+    }
+
+    aside h4 {
+        font-size: 17px;
+    }
+
+    aside .nav {
+        margin-top: 10px;
+    }
+
+    main {
+        padding: 20px !important;
+    }
+
+    main h2 {
+        font-size: 22px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .table {
+        min-width: 650px;
+    }
+}
