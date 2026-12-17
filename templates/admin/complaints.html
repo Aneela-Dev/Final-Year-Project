@@ -1,0 +1,202 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaints | Hostel Management System</title>
+         <!-- BOOTSTRAP  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+       <!-- BOOTSTRAP ICONS  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <!-- CUSTOM CSS  -->
+    <link rel="stylesheet" href="{% static 'css/admin.css' %}">
+       <!-- DASHBOARD CSS  -->
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- Sidebar -->
+        <aside class="col-md-3 col-lg-2 sidebar">
+            <h4 class="text-white text-center py-4">Hostel Admin</h4>
+
+            <a href="#" class="nav-link"><i class="bi bi-speedometer2"></i> Dashboard</a>
+            <a href="#" class="nav-link"><i class="bi bi-people"></i> Students</a>
+            <a href="#" class="nav-link"><i class="bi bi-door-closed"></i> Rooms</a>
+            <a href="#" class="nav-link"><i class="bi bi-person-badge"></i> Staff</a>
+            <a href="#" class="nav-link"><i class="bi bi-calendar-check"></i> Attendance</a>
+            <a href="#" class="nav-link"><i class="bi bi-cash"></i> Fees</a>
+            <a href="#" class="nav-link"><i class="bi bi-tools"></i> Maintenance</a>
+            <a href="#" class="nav-link active"><i class="bi bi-chat-left-text"></i> Complaints</a>
+            <a href="#" class="nav-link"><i class="bi bi-megaphone"></i> Announcements</a>
+            <a href="#" class="nav-link"><i class="bi bi-person-circle"></i> Profile</a>
+            <a href="#" class="nav-link"><i class="bi bi-gear"></i> Settings</a>
+            <a href="#" class="nav-link"><i class="bi bi-box-arrow-right"></i> Logout</a>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="col-md-9 col-lg-10 p-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2>Complaints Management</h2>
+                    <p class="text-muted">View and manage hostel student complaints.</p>
+                </div>
+                <button class="btn btn-primary">
+                    <i class="bi bi-download"></i> Export
+                </button>
+            </div>
+
+            <!-- Summary Cards -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm p-3">
+                        <h6>Total Complaints</h6>
+                        <h3>48</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm p-3">
+                        <h6>Pending</h6>
+                        <h3 class="text-warning">12</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm p-3">
+                        <h6>In Progress</h6>
+                        <h3 class="text-primary">8</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm p-3">
+                        <h6>Resolved</h6>
+                        <h3 class="text-success">28</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="card shadow-sm p-3 mb-4">
+                <div class="row g-3">
+
+                    <div class="col-md-5">
+                        <input type="text" class="form-control"
+                               placeholder="Search by student or complaint...">
+                    </div>
+
+                    <div class="col-md-3">
+                        <select class="form-select">
+                            <option value="">All Categories</option>
+                            <option>Room</option>
+                            <option>Food</option>
+                            <option>Cleanliness</option>
+                            <option>Electricity</option>
+                            <option>Water</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-2">
+                        <select class="form-select">
+                            <option value="">All Status</option>
+                            <option>Pending</option>
+                            <option>In Progress</option>
+                            <option>Resolved</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-2">
+                        <button class="btn btn-secondary w-100">
+                            <i class="bi bi-funnel"></i> Filter
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Complaints Table -->
+            <div class="card shadow-sm">
+                <div class="card-header bg-white">
+                    <h5 class="mb-0">Student Complaints</h5>
+                </div>
+
+                <div class="card-body table-responsive">
+                    <table class="table table-hover align-middle">
+
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student Name</th>
+                                <th>Room</th>
+                                <th>Category</th>
+                                <th>Complaint</th>
+                                <th>Date</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>#C001</td>
+                                <td>Ayesha Khan</td>
+                                <td>101</td>
+                                <td>Electricity</td>
+                                <td>Room light not working</td>
+                                <td>08 Dec 2026</td>
+                                <td><span class="badge bg-danger">High</span></td>
+                                <td><span class="badge bg-warning text-dark">Pending</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>#C002</td>
+                                <td>Fatima Ali</td>
+                                <td>102</td>
+                                <td>Cleanliness</td>
+                                <td>Room cleaning required</td>
+                                <td>07 Dec 2026</td>
+                                <td><span class="badge bg-info">Medium</span></td>
+                                <td><span class="badge bg-primary">In Progress</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>#C003</td>
+                                <td>Hira Ahmed</td>
+                                <td>105</td>
+                                <td>Water</td>
+                                <td>Water supply issue</td>
+                                <td>06 Dec 2026</td>
+                                <td><span class="badge bg-danger">High</span></td>
+                                <td><span class="badge bg-success">Resolved</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

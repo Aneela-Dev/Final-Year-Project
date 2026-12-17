@@ -1,0 +1,173 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | Hostel Management System</title>
+          <!-- BOOTSTRAP CSS  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+       <!-- BOOTSTRAP ICON  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+         <!-- CUSTOM CSS  -->
+    <link rel="stylesheet" href="{% static 'css/staff.css' %}">
+        <!-- DASHBOARD CSS  -->
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- Sidebar -->
+        <aside class="col-md-3 col-lg-2 sidebar">
+            <h4 class="text-white text-center py-4">Hostel Staff</h4>
+
+            <a href="#" class="nav-link"><i class="bi bi-speedometer2"></i> Dashboard</a>
+            <a href="#" class="nav-link"><i class="bi bi-calendar-check"></i> My Attendance</a>
+            <a href="#" class="nav-link active"><i class="bi bi-tools"></i> My Tasks</a>
+            <a href="#" class="nav-link"><i class="bi bi-exclamation-circle"></i> Maintenance Requests</a>
+            <a href="#" class="nav-link"><i class="bi bi-megaphone"></i> Announcements</a>
+            <a href="#" class="nav-link"><i class="bi bi-person-circle"></i> My Profile</a>
+            <a href="#" class="nav-link"><i class="bi bi-gear"></i> Settings</a>
+            <a href="#" class="nav-link"><i class="bi bi-box-arrow-right"></i> Logout</a>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="col-md-9 col-lg-10 p-4">
+
+            <div class="mb-4">
+                <h2>My Assigned Tasks</h2>
+                <p class="text-muted">View and manage your assigned hostel duties.</p>
+            </div>
+
+            <!-- Summary Cards -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-3">
+                        <h6>Total Tasks</h6>
+                        <h3>08</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-3">
+                        <h6>Pending Tasks</h6>
+                        <h3 class="text-warning">03</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-3">
+                        <h6>Completed Tasks</h6>
+                        <h3 class="text-success">05</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="card shadow-sm p-3 mb-4">
+                <div class="row g-3">
+
+                    <div class="col-md-5">
+                        <input type="text" class="form-control"
+                               placeholder="Search task...">
+                    </div>
+
+                    <div class="col-md-4">
+                        <select class="form-select">
+                            <option value="">All Task Status</option>
+                            <option>Pending</option>
+                            <option>In Progress</option>
+                            <option>Completed</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-3">
+                        <button class="btn btn-primary w-100">
+                            <i class="bi bi-search"></i> Search
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Tasks Table -->
+            <div class="card shadow-sm">
+                <div class="card-header bg-white">
+                    <h5 class="mb-0">Task List</h5>
+                </div>
+
+                <div class="card-body table-responsive">
+
+                    <table class="table table-hover align-middle">
+
+                        <thead>
+                            <tr>
+                                <th>Task ID</th>
+                                <th>Task Description</th>
+                                <th>Location</th>
+                                <th>Assigned Date</th>
+                                <th>Deadline</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>#T001</td>
+                                <td>Repair room light</td>
+                                <td>Room 101</td>
+                                <td>08 Dec 2026</td>
+                                <td>09 Dec 2026</td>
+                                <td><span class="badge bg-danger">High</span></td>
+                                <td><span class="badge bg-warning text-dark">Pending</span></td>
+                                <td>
+                                    <a href="#" class="btn btn-sm btn-primary">View</a>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>#T002</td>
+                                <td>Check electrical wiring</td>
+                                <td>Room 105</td>
+                                <td>07 Dec 2026</td>
+                                <td>10 Dec 2026</td>
+                                <td><span class="badge bg-info">Medium</span></td>
+                                <td><span class="badge bg-primary">In Progress</span></td>
+                                <td>
+                                    <a href="#" class="btn btn-sm btn-primary">View</a>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>#T003</td>
+                                <td>Repair corridor light</td>
+                                <td>First Floor</td>
+                                <td>05 Dec 2026</td>
+                                <td>07 Dec 2026</td>
+                                <td><span class="badge bg-success">Low</span></td>
+                                <td><span class="badge bg-success">Completed</span></td>
+                                <td>
+                                    <a href="#" class="btn btn-sm btn-primary">View</a>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

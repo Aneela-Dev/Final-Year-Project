@@ -1,0 +1,96 @@
+{% extends 'student/base.html' %}
+
+{% block title %}My Bookings | Hostel Management System{% endblock %}
+
+{% block page_heading %}My Bookings{% endblock %}
+
+{% block content %}
+
+<section class="welcome-section">
+    <h2>My Room Bookings</h2>
+    <p>
+        View your hostel room booking requests and their status.
+    </p>
+</section>
+
+<!-- BOOKINGS SUMMARY -->
+<div class="row mt-4 g-3">
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Total Bookings</h6>
+            <h3>02</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Approved Bookings</h6>
+            <h3>01</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Pending Bookings</h6>
+            <h3>01</h3>
+        </div>
+    </div>
+
+</div>
+
+<!-- BOOKING HISTORY -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Booking History</h5>
+
+        <div class="table-responsive">
+
+            <table class="table table-hover align-middle">
+
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Room Type</th>
+                        <th>Request Date</th>
+                        <th>Room Number</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#BK001</td>
+                        <td>Shared Room</td>
+                        <td>01 Dec 2026</td>
+                        <td>R-101</td>
+                        <td>
+                            <span class="badge bg-success">
+                                Approved
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>#BK002</td>
+                        <td>Single Room</td>
+                        <td>05 Dec 2026</td>
+                        <td>Not Assigned</td>
+                        <td>
+                            <span class="badge bg-warning text-dark">
+                                Pending
+                            </span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

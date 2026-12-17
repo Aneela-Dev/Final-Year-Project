@@ -1,0 +1,107 @@
+{% extends 'student/base.html' %}
+
+{% block title %}Settings | Hostel Management System{% endblock %}
+
+{% block page_heading %}Settings{% endblock %}
+
+{% block content %}
+
+<!-- WELCOME SECTION -->
+<section class="welcome-section">
+    <h2>Account Settings</h2>
+    <p>Manage your account security and preferences.</p>
+</section>
+
+<!-- ACCOUNT INFORMATION -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Account Information</h5>
+
+        <div class="mb-3">
+            <label class="form-label">Account Role</label>
+            <input type="text" class="form-control"
+                   value="Student" readonly>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Account Status</label>
+            <input type="text" class="form-control"
+                   value="Active" readonly>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control"
+                   value="student@example.com" readonly>
+        </div>
+
+    </div>
+</section>
+
+<!-- CHANGE PASSWORD -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Change Password</h5>
+
+        <form method="post" action="#">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label class="form-label">Current Password</label>
+                <input type="password"
+                       name="current_password"
+                       class="form-control"
+                       placeholder="Enter current password"
+                       required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">New Password</label>
+                <input type="password"
+                       name="new_password"
+                       class="form-control"
+                       placeholder="Enter new password"
+                       required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Confirm New Password</label>
+                <input type="password"
+                       name="confirm_password"
+                       class="form-control"
+                       placeholder="Confirm new password"
+                       required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Update Password
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- ACCOUNT SUPPORT -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Account Support</h5>
+
+        <p>
+            If you need help with your account or want to update
+            information that cannot be changed here, please
+            contact the hostel administration.
+        </p>
+
+        <p class="mb-0">
+            <strong>Account Security:</strong>
+            Never share your password with anyone.
+        </p>
+
+    </div>
+</section>
+
+{% endblock %}

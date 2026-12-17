@@ -1,0 +1,290 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hostel Management System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/landing.css' %}?v=17">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>Hostel Management System</h2>
+            </div>
+
+            <ul class="nav-link">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="{% url 'login' %}" class="login-btn">Login</a>
+                <a href="{% url 'signup' %}" class="signup-btn">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-label">Welcome to HMS</p>
+
+                <h1>Your Comfort, Your Safety <span>Our Priority</span></h1>
+
+                <p class="hero-description">
+                    A modern Hostel Management System designed especially
+                    for female students. Discover a comfortable, secure
+                    and organized hostel living experience.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="{% url 'signup' %}" class="primary-btn">Get Started</a>
+                    <a href="#about" class="secondary-btn">Explore More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <p class="section-label">ABOUT OUR SYSTEM</p>
+
+                    <h2>Making Hostel Living Simple and Organized</h2>
+
+                    <p>
+                        Hostel Management System is a web-based platform
+                        designed to simplify hostel administration and
+                        student accommodation.
+                    </p>
+
+                    <p>
+                        It provides a centralized system for managing
+                        student registration, room allocation, bookings,
+                        payments, announcements and hostel activities.
+                    </p>
+
+                    <a href="#facilities" class="primary-btn">
+                        Discover Our Facilities
+                    </a>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="about-box" style="margin-top: 10px;">
+                        <div class="about-icon">HMS</div>
+                        <h3>Smart Hostel Management</h3>
+                        <p>
+                            Comfortable Living . Organized Management .
+                            Better Experience.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FACILITIES SECTION -->
+    <section class="facilities-section" id="facilities">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-label">What We Offer</p>
+                <h2>Our Hostel Management Features</h2>
+                <p>
+                    Everything needed for smooth and organized
+                    hostel management.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">01</div>
+                        <h4>Student Management</h4>
+                        <p>Manage student registrations, profiles, and personal information.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">02</div>
+                        <h4>Room Management</h4>
+                        <p>Manage room details, availability and room allocations.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">03</div>
+                        <h4>Booking Management</h4>
+                        <p>Handle accommodation requests and student bookings.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">04</div>
+                        <h4>Payment Management</h4>
+                        <p>Maintain hostel rent and payment records.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">05</div>
+                        <h4>Announcements</h4>
+                        <p>Share important notices and updates with students.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">06</div>
+                        <h4>Staff Management</h4>
+                        <p>Organize staff information and hostel responsibilities.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-section">
+        <div class="container text-center">
+
+            <p class="section-label">WHY CHOOSE HMS?</p>
+            <h2>A Better Way to Manage Hostel Life</h2>
+
+            <div class="row g-4 mt-4">
+
+                <div class="col-md-4">
+                    <div class="why-card">
+                        <h4>Easy Management</h4>
+                        <p>Access important hostel information through one platform.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="why-card">
+                        <h4>Organized Records</h4>
+                        <p>Keep student, room and payment records organized.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="why-card">
+                        <h4>Convenient Access</h4>
+                        <p>Manage hostel activities through a simple online system.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-label">CONTACT US</p>
+                <h2>Get In Touch With Us</h2>
+                <p>
+                    Have questions about our hostel management system?
+                    Contact our administration.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="contact-info">
+                        <h4>Contact Information</h4>
+                        <p><strong>Organization:</strong> Hostel Management System</p>
+                        <p><strong>Email:</strong> info@hostel.com</p>
+                        <p><strong>Phone:</strong> +92 300 8878434</p>
+                        <p><strong>Address:</strong> Add Hostel Address</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="contact-form">
+                        <h4>Send Us a Message</h4>
+
+                        <form id="contactForm">
+                            <input type="text"
+                                   class="form-control mb-3"
+                                   placeholder="Your Name"
+                                   required>
+
+                            <input type="email"
+                                   class="form-control mb-3"
+                                   placeholder="Your Email"
+                                   required>
+
+                            <textarea class="form-control mb-3"
+                                      rows="4"
+                                      placeholder="Your Message"
+                                      required></textarea>
+
+                            <button type="submit" class="primary-btn">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row align-items-center g-3">
+
+                <div class="col-md-6 text-center text-md-start">
+                    <h4>Hostel Management System</h4>
+                    <p>Making hostel management simple and organized.</p>
+                </div>
+
+                <div class="col-md-6 text-center text-md-end">
+                    <p>
+                        &copy; <span class="current-year">2026</span>
+                        Hostel Management System. All Rights Reserved.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Landing Page JavaScript -->
+    <script src="{% static 'js/landing.js' %}"></script>
+
+</body>
+</html>

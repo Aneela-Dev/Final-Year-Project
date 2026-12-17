@@ -1,0 +1,153 @@
+{% extends 'student/base.html' %}
+
+{% block title %}Complaints | Hostel Management System{% endblock %}
+
+{% block page_heading %}My Complaints{% endblock %}
+
+{% block content %}
+
+<!-- WELCOME SECTION -->
+<section class="welcome-section">
+    <h2>Complaints & Requests</h2>
+    <p>Submit your hostel complaints and track their progress.</p>
+</section>
+
+<!-- COMPLAINT SUMMARY -->
+<div class="row g-3 mt-4">
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Total Complaints</h6>
+            <h3>03</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Pending Complaints</h6>
+            <h3 class="text-warning">01</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Resolved Complaints</h6>
+            <h3 class="text-success">02</h3>
+        </div>
+    </div>
+
+</div>
+
+<!-- SUBMIT COMPLAINT FORM -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Submit a New Complaint</h5>
+
+        <form method="post" action="#">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label class="form-label">Complaint Subject</label>
+                <input
+                    type="text"
+                    name="subject"
+                    class="form-control"
+                    placeholder="Enter complaint subject"
+                    required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Complaint Category</label>
+
+                <select name="category" class="form-select" required>
+                    <option value="">Select Category</option>
+                    <option value="Room Maintenance">Room Maintenance</option>
+                    <option value="Electricity">Electricity</option>
+                    <option value="Water Supply">Water Supply</option>
+                    <option value="Cleanliness">Cleanliness</option>
+                    <option value="Food">Food</option>
+                    <option value="Security">Security</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Complaint Description</label>
+                <textarea
+                    name="description"
+                    class="form-control"
+                    rows="4"
+                    placeholder="Describe your complaint..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Submit Complaint
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- COMPLAINT HISTORY -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Complaint History</h5>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+
+                <thead>
+                    <tr>
+                        <th>Complaint ID</th>
+                        <th>Subject</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#CMP001</td>
+                        <td>Water Supply Issue</td>
+                        <td>Water Supply</td>
+                        <td>02 Dec 2026</td>
+                        <td>
+                            <span class="badge bg-success">Resolved</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>#CMP002</td>
+                        <td>Room Fan Not Working</td>
+                        <td>Electricity</td>
+                        <td>04 Dec 2026</td>
+                        <td>
+                            <span class="badge bg-warning text-dark">Pending</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>#CMP003</td>
+                        <td>Room Cleaning</td>
+                        <td>Cleanliness</td>
+                        <td>05 Dec 2026</td>
+                        <td>
+                            <span class="badge bg-success">Resolved</span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

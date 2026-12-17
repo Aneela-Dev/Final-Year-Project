@@ -1,0 +1,277 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | Hostel Management System</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+
+<body>
+
+<div class="student-dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <i class="bi bi-building"></i>
+            <span>HostelCare</span>
+        </div>
+
+        <div class="sidebar-menu">
+            <a href="{% url 'student_dashboard' %}" class="active">
+                <i class="bi bi-grid"></i> Dashboard
+            </a>
+
+            <a href="{% url 'student_rooms' %}">
+                <i class="bi bi-door-open"></i> My Room
+            </a>
+
+            <a href="{% url 'student_bookings' %}">
+                <i class="bi bi-calendar-check"></i> Bookings
+            </a>
+
+            <a href="{% url 'student_payments' %}">
+                <i class="bi bi-credit-card"></i> Payments
+            </a>
+
+            <a href="{% url 'student_complaints' %}">
+                <i class="bi bi-chat-left-text"></i> Complaints
+            </a>
+
+            <a href="{% url 'student_announcements' %}">
+                <i class="bi bi-megaphone"></i> Announcements
+            </a>
+
+            <a href="{% url 'student_profile' %}">
+                <i class="bi bi-person-circle"></i> My Profile
+            </a>
+
+            <a href="{% url 'student_settings' %}">
+                <i class="bi bi-gear"></i> Settings
+            </a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <a href="{% url 'login' %}">
+                <i class="bi bi-box-arrow-right"></i> Logout
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Area -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <div>
+                <h5>Student Dashboard</h5>
+                <small>Hostel Management System</small>
+            </div>
+
+            <div class="topbar-right">
+                <a href="#" class="notification-icon">
+                    <i class="bi bi-bell"></i>
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="student-info">
+                    <div class="student-avatar">SA</div>
+                    <div>
+                        <strong>Student Name</strong>
+                        <small>Hostel Resident</small>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <div>
+                <h2>Welcome Back, Student!</h2>
+                <p>Manage your hostel activities from your dashboard.</p>
+            </div>
+
+            <div class="welcome-icon">
+                <i class="bi bi-house-heart"></i>
+            </div>
+        </section>
+
+        <!-- Overview Cards -->
+        <section class="row g-3 overview-cards">
+
+            <div class="col-md-6 col-xl-3">
+                <div class="overview-card">
+                    <div class="card-icon blue">
+                        <i class="bi bi-door-open"></i>
+                    </div>
+                    <div>
+                        <p>Room Number</p>
+                        <h3>102</h3>
+                        <small>First Floor</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-xl-3">
+                <div class="overview-card">
+                    <div class="card-icon green">
+                        <i class="bi bi-check-circle"></i>
+                    </div>
+                    <div>
+                        <p>Booking Status</p>
+                        <h3>Approved</h3>
+                        <small>Current Booking</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-xl-3">
+                <div class="overview-card">
+                    <div class="card-icon orange">
+                        <i class="bi bi-wallet2"></i>
+                    </div>
+                    <div>
+                        <p>Pending Fees</p>
+                        <h3>Rs. 0</h3>
+                        <small>No pending payment</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-xl-3">
+                <div class="overview-card">
+                    <div class="card-icon purple">
+                        <i class="bi bi-chat-dots"></i>
+                    </div>
+                    <div>
+                        <p>Complaints</p>
+                        <h3>02</h3>
+                        <small>Under review</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="content-card">
+            <h5>Quick Actions</h5>
+
+            <div class="quick-actions">
+                <a href="#" class="action-item">
+                    <i class="bi bi-credit-card"></i>
+                    <span>Pay Hostel Fees</span>
+                </a>
+
+                <a href="#" class="action-item">
+                    <i class="bi bi-plus-circle"></i>
+                    <span>Submit Complaint</span>
+                </a>
+
+                <a href="#" class="action-item">
+                    <i class="bi bi-calendar-plus"></i>
+                    <span>Room Booking</span>
+                </a>
+
+                <a href="#" class="action-item">
+                    <i class="bi bi-person"></i>
+                    <span>Update Profile</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Bottom Sections -->
+        <div class="row g-3">
+
+            <!-- Payment Information -->
+            <div class="col-lg-7">
+                <section class="content-card h-100">
+                    <h5>Recent Payments</h5>
+
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+                            <thead>
+                                <tr>
+                                    <th>Payment ID</th>
+                                    <th>Amount</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>PAY-001</td>
+                                    <td>Rs. 15,000</td>
+                                    <td>01 Dec 2026</td>
+                                    <td>
+                                        <span class="status-badge paid">Paid</span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>PAY-002</td>
+                                    <td>Rs. 15,000</td>
+                                    <td>01 Nov 2026</td>
+                                    <td>
+                                        <span class="status-badge paid">Paid</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Announcements -->
+            <div class="col-lg-5">
+                <section class="content-card h-100">
+                    <h5>Latest Announcements</h5>
+
+                    <div class="announcement-item">
+                        <span class="announcement-date">08 Dec 2026</span>
+                        <h6>Hostel Maintenance</h6>
+                        <p>Routine maintenance will take place this week.</p>
+                    </div>
+
+                    <div class="announcement-item">
+                        <span class="announcement-date">06 Dec 2026</span>
+                        <h6>Monthly Fee Reminder</h6>
+                        <p>Please check your monthly hostel fee details.</p>
+                    </div>
+
+                    <div class="announcement-item">
+                        <span class="announcement-date">03 Dec 2026</span>
+                        <h6>Hostel Notice</h6>
+                        <p>Please follow hostel rules and regulations.</p>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>© 2026 HostelCare | Hostel Management System</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="{% static 'js/dashboard.js' %}"></script>
+<script src="{% static 'js/student.js' %}"></script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements | Hostel Management System</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- BOOTSTRAP ICON  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CUSTOM CSS STYLE -->
+    <link rel="stylesheet" href="{% static 'css/staff.css' %}">
+       <!-- DASHBOARD CSS  -->
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- Sidebar -->
+        <aside class="col-md-3 col-lg-2 bg-dark text-white min-vh-100 p-3">
+            <h4 class="mb-4">Hostel Management</h4>
+
+            <nav class="nav flex-column">
+                <a href="#" class="nav-link text-white">Dashboard</a>
+                <a href="#" class="nav-link text-white">My Attendance</a>
+                <a href="#" class="nav-link text-white">My Tasks</a>
+                <a href="#" class="nav-link text-white">Maintenance Requests</a>
+                <a href="#" class="nav-link text-white active">Announcements</a>
+                <a href="#" class="nav-link text-white">My Profile</a>
+                <a href="#" class="nav-link text-white">Settings</a>
+                <a href="#" class="nav-link text-danger">Logout</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="col-md-9 col-lg-10 p-4">
+
+            <div class="mb-4">
+                <h2>Announcements</h2>
+                <p class="text-muted">Stay updated with important hostel notices.</p>
+            </div>
+
+            <!-- Announcement 1 -->
+            <div class="card shadow-sm mb-3">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between flex-wrap">
+                        <h5>Staff Meeting</h5>
+                        <span class="badge bg-primary">Important</span>
+                    </div>
+
+                    <p class="text-muted mb-2">08 December 2026</p>
+
+                    <p>
+                        All staff members are requested to attend the monthly
+                        staff meeting in the hostel administration office.
+                    </p>
+
+                    <small class="text-muted">Posted by: Admin</small>
+                </div>
+            </div>
+
+            <!-- Announcement 2 -->
+            <div class="card shadow-sm mb-3">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between flex-wrap">
+                        <h5>Maintenance Schedule</h5>
+                        <span class="badge bg-warning text-dark">Notice</span>
+                    </div>
+
+                    <p class="text-muted mb-2">07 December 2026</p>
+
+                    <p>
+                        Routine maintenance and inspection of hostel rooms
+                        will take place this week. Staff members should
+                        follow their assigned schedules.
+                    </p>
+
+                    <small class="text-muted">Posted by: Admin</small>
+                </div>
+            </div>
+
+            <!-- Announcement 3 -->
+            <div class="card shadow-sm mb-3">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between flex-wrap">
+                        <h5>Attendance Reminder</h5>
+                        <span class="badge bg-success">General</span>
+                    </div>
+
+                    <p class="text-muted mb-2">05 December 2026</p>
+
+                    <p>
+                        All staff members must mark their attendance
+                        according to their assigned duty timings.
+                    </p>
+
+                    <small class="text-muted">Posted by: Admin</small>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+{% extends 'student/base.html' %}
+
+{% block title %}Payments | Hostel Management System{% endblock %}
+
+{% block page_heading %}My Payments{% endblock %}
+
+{% block content %}
+
+<!-- WELCOME SECTION -->
+<section class="welcome-section">
+    <h2>Hostel Fee & Payments</h2>
+    <p>View your hostel fee details and payment history.</p>
+</section>
+
+<!-- PAYMENT SUMMARY -->
+<div class="row g-3 mt-4">
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Total Fee</h6>
+            <h3>Rs. 25,000</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Paid Amount</h6>
+            <h3 class="text-success">Rs. 20,000</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Remaining Amount</h6>
+            <h3 class="text-danger">Rs. 5,000</h3>
+        </div>
+    </div>
+
+</div>
+
+<!-- CURRENT FEE DETAILS -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Current Fee Details</h5>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+
+                <thead>
+                    <tr>
+                        <th>Fee Description</th>
+                        <th>Amount</th>
+                        <th>Due Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Monthly Hostel Fee</td>
+                        <td>Rs. 25,000</td>
+                        <td>10 December 2026</td>
+                        <td>
+                            <span class="badge bg-warning text-dark">
+                                Partially Paid
+                            </span>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </div>
+</section>
+
+<!-- PAYMENT HISTORY -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Payment History</h5>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>Payment Date</th>
+                        <th>Amount</th>
+                        <th>Payment Method</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>#PAY001</td>
+                        <td>02 December 2026</td>
+                        <td>Rs. 10,000</td>
+                        <td>Bank Transfer</td>
+                        <td>
+                            <span class="badge bg-success">Paid</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>#PAY002</td>
+                        <td>04 December 2026</td>
+                        <td>Rs. 10,000</td>
+                        <td>Cash</td>
+                        <td>
+                            <span class="badge bg-success">Paid</span>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

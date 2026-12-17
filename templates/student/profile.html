@@ -1,0 +1,117 @@
+{% extends 'student/base.html' %}
+
+{% block title %}My Profile | Hostel Management System{% endblock %}
+
+{% block page_heading %}My Profile{% endblock %}
+
+{% block content %}
+
+<!-- WELCOME SECTION -->
+<section class="welcome-section">
+    <h2>My Personal Profile</h2>
+    <p>
+        View your personal and hostel registration information.
+    </p>
+</section>
+
+<!-- PROFILE INFORMATION -->
+<section class="content-section mt-4">
+
+    <div class="content-card">
+
+        <!-- PROFILE HEADER -->
+        <div class="text-center mb-4">
+            <div class="rounded-circle bg-primary text-white d-inline-flex
+                justify-content-center align-items-center"
+                style="width: 90px; height: 90px; font-size: 32px;">
+                S
+            </div>
+
+            <h4 class="mt-3">Student Name</h4>
+            <p class="text-muted">Student ID: ST-001</p>
+        </div>
+
+        <!-- PERSONAL INFORMATION -->
+        <h5 class="mb-3">Personal Information</h5>
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control"
+                       value="Student Name" readonly>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Student ID / Registration Number</label>
+                <input type="text" class="form-control"
+                       value="ST-001" readonly>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control"
+                       value="student@example.com" readonly>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Phone Number</label>
+                <input type="text" class="form-control"
+                       value="0300-0000000" readonly>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Department</label>
+                <input type="text" class="form-control"
+                       value="Computer Science" readonly>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Semester</label>
+                <input type="text" class="form-control"
+                       value="7th Semester" readonly>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Emergency Contact</label>
+                <input type="text" class="form-control"
+                       value="0300-0000000" readonly>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Permanent Address</label>
+                <textarea class="form-control" rows="3" readonly></textarea>
+            </div>
+
+        </div>
+
+        <!-- HOSTEL INFORMATION -->
+        <div class="mt-4">
+            <h5 class="mb-3">Hostel Information</h5>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="form-label">Room Number</label>
+                    <input type="text" class="form-control"
+                           value="R-101" readonly>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Booking Status</label>
+                    <input type="text" class="form-control"
+                           value="Approved" readonly>
+                </div>
+
+            </div>
+        </div>
+
+        <p class="text-muted mt-4 mb-0">
+            To update your information, please contact the hostel administration.
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}

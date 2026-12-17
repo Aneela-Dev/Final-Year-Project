@@ -1,0 +1,115 @@
+{% extends 'student/base.html' %}
+
+{% block title %}Room Details | Hostel Management System{% endblock %}
+
+{% block page_heading %}Room Details{% endblock %}
+
+{% block content %}
+
+<section class="welcome-section">
+    <h2>My Hostel Room</h2>
+    <p>
+        View your allocated room and accommodation details.
+    </p>
+</section>
+
+<!-- ROOM SUMMARY -->
+<div class="row g-3 mt-4">
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Room Number</h6>
+            <h3>R-101</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Room Type</h6>
+            <h3>Shared</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="content-card">
+            <h6>Room Status</h6>
+            <h3 class="text-success">Allocated</h3>
+        </div>
+    </div>
+
+</div>
+
+<!-- ROOM INFORMATION -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-4">Room Information</h5>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <label class="form-label text-muted">Room Number</label>
+                <h6>R-101</h6>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label text-muted">Floor</label>
+                <h6>First Floor</h6>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label text-muted">Room Type</label>
+                <h6>Shared Room</h6>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label text-muted">Room Capacity</label>
+                <h6>2 Students</h6>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label text-muted">Room Status</label>
+                <span class="badge bg-success">Allocated</span>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label text-muted">Allocation Date</label>
+                <h6>01 December 2026</h6>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ROOM FACILITIES -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Room Facilities</h5>
+
+        <div class="row g-3">
+
+            <div class="col-md-4"><p>Bed</p></div>
+            <div class="col-md-4"><p>Study Table</p></div>
+            <div class="col-md-4"><p>Wardrobe</p></div>
+            <div class="col-md-4"><p>Electricity</p></div>
+            <div class="col-md-4"><p>Fan</p></div>
+            <div class="col-md-4"><p>Wi-Fi</p></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ROOMMATE INFORMATION -->
+<section class="content-section mt-4">
+    <div class="content-card">
+
+        <h5 class="mb-3">Roommate Information</h5>
+
+        <p><strong>Student Name:</strong> Roommate Name</p>
+        <p class="mb-0"><strong>Room Number:</strong> R-101</p>
+
+    </div>
+</section>
+
+{% endblock %}

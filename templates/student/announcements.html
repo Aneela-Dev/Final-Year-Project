@@ -1,0 +1,50 @@
+{% extends 'student/base.html' %}
+
+{% block title %}Announcements | Hostel Management System{% endblock %}
+
+{% block page_heading %}Announcements{% endblock %}
+
+{% block content %}
+
+<!-- WELCOME SECTION -->
+<section class="welcome-section">
+    <h2>Hostel Announcements</h2>
+    <p>
+        Stay updated with the latest hostel news and notices.
+    </p>
+</section>
+
+<!-- ANNOUNCEMENTS -->
+<section class="content-section mt-4">
+
+    <div class="content-card mb-3">
+        <span class="badge bg-primary">Important</span>
+        <h5 class="mt-2">Monthly Hostel Fee Reminder</h5>
+        <p>
+            Please submit your monthly hostel fee before the due date.
+        </p>
+        <small>Published: 01 December 2026</small>
+    </div>
+
+    <div class="content-card mb-3">
+        <span class="badge bg-success">General</span>
+        <h5 class="mt-2">Hostel Cleanliness Notice</h5>
+        <p>
+            All students are requested to keep their rooms and common
+            areas clean.
+        </p>
+        <small>Published: 28 November 2026</small>
+    </div>
+
+    <div class="content-card mb-3">
+        <span class="badge bg-warning text-dark">Reminder</span>
+        <h5 class="mt-2">Hostel Meeting</h5>
+        <p>
+            Students are requested to attend the monthly hostel meeting.
+        </p>
+        <small>Published: 25 November 2026</small>
+    </div>
+
+</section>
+
+{% endblock %}

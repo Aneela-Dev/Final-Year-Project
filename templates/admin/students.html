@@ -1,0 +1,257 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Management | Hostel Management System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/admin.css' %}">
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- Sidebar -->
+        <aside class="col-md-3 col-lg-2 bg-dark text-white min-vh-100 p-3">
+            <h4 class="text-center mb-4">Hostel Admin</h4>
+
+            <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-speedometer2 me-2"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link active text-white">
+                        <i class="bi bi-people me-2"></i> Students
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-door-open me-2"></i> Rooms
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-person-badge me-2"></i> Staff
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-calendar-check me-2"></i> Attendance
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-cash-stack me-2"></i> Fees
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-tools me-2"></i> Maintenance
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-chat-left-text me-2"></i> Complaints
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white">
+                        <i class="bi bi-megaphone me-2"></i> Announcements
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="col-md-9 col-lg-10 p-4">
+
+            <!-- Heading -->
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+                <div>
+                    <h2>Students Management</h2>
+                    <p class="text-muted">View and manage hostel students.</p>
+                </div>
+
+                <a href="#" class="btn btn-primary">
+                    <i class="bi bi-person-plus me-2"></i>Add Student
+                </a>
+            </div>
+
+            <!-- Statistics -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 p-3">
+                        <h6 class="text-muted">Total Students</h6>
+                        <h3>120</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 p-3">
+                        <h6 class="text-muted">Active Students</h6>
+                        <h3 class="text-success">105</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 p-3">
+                        <h6 class="text-muted">Pending Verification</h6>
+                        <h3 class="text-warning">15</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="card shadow-sm border-0 p-3 mb-4">
+                <div class="row g-2">
+
+                    <div class="col-md-6">
+                        <input type="search" class="form-control"
+                               placeholder="Search by name, student ID or phone">
+                    </div>
+
+                    <div class="col-md-3">
+                        <select class="form-select">
+                            <option value="">All Statuses</option>
+                            <option>Active</option>
+                            <option>Pending</option>
+                            <option>Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-3">
+                        <select class="form-select">
+                            <option value="">All Rooms</option>
+                            <option>Room 101</option>
+                            <option>Room 102</option>
+                            <option>Room 103</option>
+                        </select>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Students Table -->
+            <div class="card shadow-sm border-0">
+
+                <div class="card-header bg-white py-3">
+                    <h5 class="mb-0">All Hostel Students</h5>
+                </div>
+
+                <div class="card-body table-responsive">
+
+                    <table class="table table-hover align-middle">
+
+                        <thead class="table-light">
+                            <tr>
+                                <th>Student ID</th>
+                                <th>Full Name</th>
+                                <th>Phone</th>
+                                <th>Room</th>
+                                <th>Joining Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>HS001</td>
+                                <td>Ayesha Khan</td>
+                                <td>03001234567</td>
+                                <td>101</td>
+                                <td>01-01-2026</td>
+                                <td><span class="badge bg-success">Active</span></td>
+                                <td>
+                                    <a href="#" class="btn btn-sm btn-info text-white"
+                                       title="View">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-sm btn-warning"
+                                       title="Edit">
+                                        <i class="bi bi-pencil-square"></i>
+                                    </a>
+                                    <button type="button" class="btn btn-sm btn-danger"
+                                            title="Delete">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>HS002</td>
+                                <td>Fatima Ali</td>
+                                <td>03011234567</td>
+                                <td>102</td>
+                                <td>05-02-2026</td>
+                                <td><span class="badge bg-success">Active</span></td>
+                                <td>
+                                    <a href="#" class="btn btn-sm btn-info text-white"
+                                       title="View">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-sm btn-warning"
+                                       title="Edit">
+                                        <i class="bi bi-pencil-square"></i>
+                                    </a>
+                                    <button type="button" class="btn btn-sm btn-danger"
+                                            title="Delete">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>HS003</td>
+                                <td>Maryam Ahmed</td>
+                                <td>03021234567</td>
+                                <td>103</td>
+                                <td>10-03-2026</td>
+                                <td><span class="badge bg-warning text-dark">Pending</span></td>
+                                <td>
+                                    <a href="#" class="btn btn-sm btn-info text-white"
+                                       title="View">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-sm btn-warning"
+                                       title="Edit">
+                                        <i class="bi bi-pencil-square"></i>
+                                    </a>
+                                    <button type="button" class="btn btn-sm btn-danger"
+                                            title="Delete">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
